@@ -1,0 +1,19 @@
+{
+  "description": "ace-e2e-parent-20260421-032304 — a parent app built with ACE.",
+  "instance_init": {
+    "setup_script": "ace-setup.sh"
+  },
+  "name": "ace-e2e-parent-20260421-032304",
+  "parentApp": {
+    "mode": "build"
+  },
+  "services": [
+    {
+      "cwd": ".",
+      "name": "devlay",
+      "restartOrder": 0,
+      "start": "pnpm dev"
+    }
+  ],
+  "version": 3
+}

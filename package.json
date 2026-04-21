@@ -1,0 +1,14 @@
+{
+  "dependencies": {
+    "@acetoprod/devlay-oss": "^0.1.0"
+  },
+  "description": "Parent app scaffold — extend via DevLay Master.",
+  "name": "ace-e2e-parent-20260421-032304",
+  "packageManager": "pnpm@9.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "devlay",
+    "setup": "bash ace-setup.sh"
+  },
+  "version": "0.1.0"
+}
